@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nihal Mansuri - Portfolio">
+    <meta name="author" content="Nihal Mansuri">
+
+    <title> Nihal Mansuri - Portfolio</title>
+
+    <link rel="shortcut icon" href="{{ url_for('static', filename='images/gt_favicon.png') }}">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Alice&family=Open+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap -->
+    <link href="http://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap.no-icons.min.css" rel="stylesheet">
+    <!-- Icon font -->
+    <link href="http://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css" rel="stylesheet">
+    <!-- Custom styles -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+
+<header id="header">
+    <div id="head" class="parallax" parallax-speed="1">
+        <h1 id="logo" class="text-center">
+            <img class="img-circle" src="{{ url_for('static', filename='images/nihal.jpg') }}" alt="Nihal Mansuri">
+            <span class="title"> Nihal Mansuri</span>
+            <span class="tagline"> Software Developer | AI & Data Analytics Enthusiast</span>
+        </h1>
+    </div>
+
+    <nav class="navbar navbar-default navbar-sticky">
+        <div class="container-fluid">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+            </div>
+
+            <div class="navbar-collapse collapse">
+                <ul class="nav navbar-nav">
+                    <li class="active"><a href="#">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#technical-skills">Technical Skills</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#certifications">Certifications</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main id="main">
+
+    <div class="container">
+
+        <div class="row topspace">
+            <div class="col-sm-8 col-sm-offset-2">
+
+                <section id="about" class="post">
+                    <header class="entry-header">
+                        <h1 class="entry-title">About Me</h1>
+                    </header>
+                    <div class="entry-content">
+                        <p>I am a dedicated Software Developer with one year of professional experience and a strong foundation in software development. Currently pursuing my second year in <strong>Artificial Intelligence Analysis, Design, and Implementation</strong> at Durham College, I bring expertise in programming, web frameworks, data visualization, and predictive modeling. My passion lies in leveraging software and AI to solve complex business challenges and create impactful solutions.</p>
+                    </div>
+                </section>
+
+                <section id="technical-skills" class="post">
+                    <header class="entry-header">
+                        <h1 class="entry-title">Technical Skills</h1>
+                    </header>
+                    <div class="entry-content">
+                        <ul>
+                            <li><strong>Programming:</strong> Java, Python, C++, SQL, JavaScript, HTML, CSS</li>
+                            <li><strong>Frameworks:</strong> Django, Liferay</li>
+                            <li><strong>Analytics:</strong> Statistical Predictive Modeling, Data Visualization</li>
+                            <li><strong>Tools:</strong> Power BI, Excel, REST APIs</li>
+                            <li><strong>Other:</strong> SDLC, Problem Solving, Team Collaboration</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section id="experience" class="post">
+                    <header class="entry-header">
+                        <h1 class="entry-title">Experience</h1>
+                    </header>
+                    <div class="entry-content">
+                        <h3>Nice IT Company (Jul 2022 – Jan 2023)</h3>
+                        <p>Junior Software Developer</p>
+                        <ul>
+                            <li>Developed websites and applications using Python and Django.</li>
+                            <li>Delivered efficient, user-friendly, and scalable solutions for clients.</li>
+                        </ul>
+
+                        <h3>Concentric IT Pvt Ltd (Jan 2022 – Jun 2022)</h3>
+                        <p>Trainee Software Developer</p>
+                        <ul>
+                            <li>Developed scalable websites with Java and the Liferay framework.</li>
+                            <li>Collaborated with teams to optimize software performance and outcomes.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section id="projects" class="post">
+                    <header class="entry-header">
+                        <h1 class="entry-title">Projects</h1>
+                    </header>
+                    <div class="entry-content">
+                        <h3>Reward Management System</h3>
+                        <p>Developed with Liferay DXP (Java, HTML, CSS) to streamline reward processes for organizations.</p>
+
+                        <h3>Interactive Dashboard</h3>
+                        <p>Built using Power BI to analyze key metrics, sales trends, and customer insights for better business decisions.</p>
+                    </div>
+                </section>
+
+                <section id="education" class="post">
+                    <header class="entry-header">
+                        <h1 class="entry-title">Education</h1>
+                    </header>
+                    <div class="entry-content">
+                        <h3>Durham College (2024 – 2025)</h3>
+                        <p>Data Analytics Diploma | GPA: 4.11</p>
+
+                        <h3>Durham College (2025 – 2025)</h3>
+                        <p>Artificial Intelligence Analysis, Design, and Implementation (Second Year)</p>
+
+                        <h3>Dharmsinh Desai University (2018 – 2022)</h3>
+                        <p>Bachelor of Information Technology | CGPA: 7.0</p>
+                    </div>
+                </section>
+
+                <section id="certifications" class="post">
+                    <header class="entry-header">
+                        <h1 class="entry-title">Certifications</h1>
+                    </header>
+                    <div class="entry-content">
+                        <ul>
+                            <li>Certified Junior Software Developer – Nice IT Company</li>
+                            <li>Certified Junior Software Developer – Concentric IT Services Pvt. Ltd.</li>
+                        </ul>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer id="footer" class="topspace">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6 widget">
+                <h3 class="widget-title">Contact</h3>
+                <div class="widget-body">
+                    <p>Email: <a href="mailto:Nihalmansuri2017@gmail.com">Nihalmansuri2017@gmail.com</a><br>
+                    Phone: 416-837-0262<br>
+                    Location: Oshawa, ON</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 widget">
+                <h3 class="widget-title">Follow Me</h3>
+                <div class="widget-body">
+                    <p class="follow-me-icons">
+                        <a href="https://www.linkedin.com/in/nihalmansuri20" target="_blank"><i class="fa fa-linkedin"></i></a>
+                        <a href="https://github.com/nihalmansuri20" target="_blank"><i class="fa fa-github"></i></a>
+                        <a href="https://nihalmansuri20.github.io" target="_blank"><i class="fa fa-globe"></i></a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<footer id="underfooter">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 widget">
+                <div class="widget-body">
+                    <p class="text-right">&copy; 2025 Nihal Mansuri. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+<script src="http://netdna.bootstrapcdn.com/bootstrap/3.0.0/js/bootstrap.min.js"></script>
+</body>
+</html>
